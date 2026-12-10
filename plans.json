@@ -4,11 +4,11 @@
         "upiLink": "upi://pay?pa=anilkumarmaurya2407@Okicici&pn=GRID%20LOGICS%204U&am=30&cu=INR"
     },
     "plan2": {
-        "amount": "Rs 200",
-        "upiLink": "upi://pay?pa=anilkumarmaurya2407@Okicici&pn=GRID%20LOGICS%204U&am=200&cu=INR"
+        "amount": "Rs 99",
+        "upiLink": "upi://pay?pa=anilkumarmaurya2407@Okicici&pn=GRID%20LOGICS%204U&am=99&cu=INR"
     },
     "plan3": {
-        "amount": "Rs 300",
-        "upiLink": "upi://pay?pa=anilkumarmaurya2407@Okicici&pn=GRID%20LOGICS%204U&am=300&cu=INR"
+        "amount": "Rs 249",
+        "upiLink": "upi://pay?pa=anilkumarmaurya2407@Okicici&pn=GRID%20LOGICS%204U&am=249&cu=INR"
     }
 }
