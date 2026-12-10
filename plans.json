@@ -1,7 +1,7 @@
 {
     "plan1": {
         "amount": "Rs 30",
-        "upiLink": "upi://pay?pa=anilkumarmaurya2407@Okicici&pn=GRID%20LOGICS%204U&am=100&cu=INR"
+        "upiLink": "upi://pay?pa=anilkumarmaurya2407@Okicici&pn=GRID%20LOGICS%204U&am=30&cu=INR"
     },
     "plan2": {
         "amount": "Rs 200",
