@@ -1,14 +1,42 @@
 {
-    "plan1": {
-        "amount": "Rs 30",
-        "upiLink": "upi://pay?pa=anilkumarmaurya2407@Okicici&pn=GRID%20LOGICS%204U&am=30&cu=INR"
-    },
-    "plan2": {
-        "amount": "Rs 99",
-        "upiLink": "upi://pay?pa=anilkumarmaurya2407@Okicici&pn=GRID%20LOGICS%204U&am=99&cu=INR"
-    },
-    "plan3": {
-        "amount": "Rs 249",
-        "upiLink": "upi://pay?pa=anilkumarmaurya2407@Okicici&pn=GRID%20LOGICS%204U&am=249&cu=INR"
-    }
+    "upiId": "anilkumarmaurya2407@okicici",
+    "payeeName": "GRID LOGICS 4U",
+    "plans": [
+        {
+            "id": "plan1",
+            "title": "Base Plan",
+            "duration": "3 Months Access",
+            "tagline": "Full PRO access for quarterly users",
+            "price": 100,
+            "originalPrice": 150,
+            "discount": "33% OFF",
+            "badge": "",
+            "popular": false,
+            "note": "GL4U A1C 3-Month Plan"
+        },
+        {
+            "id": "plan2",
+            "title": "Yearly Pro Plan",
+            "duration": "1 Year Access",
+            "tagline": "Best value for regular office & GST work",
+            "price": 200,
+            "originalPrice": 400,
+            "discount": "50% OFF",
+            "badge": "MOST POPULAR",
+            "popular": true,
+            "note": "GL4U A1C Yearly Pro Plan"
+        },
+        {
+            "id": "plan3",
+            "title": "3-Year Business Plan",
+            "duration": "3 Years Access",
+            "tagline": "Maximum savings with long-term updates",
+            "price": 300,
+            "originalPrice": 600,
+            "discount": "50% OFF",
+            "badge": "BEST SAVER",
+            "popular": false,
+            "note": "GL4U A1C 3-Year Business Plan"
+        }
+    ]
 }
