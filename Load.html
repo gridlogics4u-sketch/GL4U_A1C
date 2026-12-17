@@ -5,9 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Downloading GL4U Document &amp; Media Studio...</title>
 
-    <!-- Automatically pulls the latest release installer from GitHub -->
-    <meta http-equiv="refresh" content="0; url=https://github.com/gridlogics4u-sketch/GL4U_A1C/releases/latest/download/GL4U_AllInOne_Studio_installer.zip">
-
     <style>
         body { font-family: 'Segoe UI', Arial, sans-serif; text-align: center; background-color: #0f172a; color: white; margin-top: 100px; }
         .container { max-width: 600px; margin: 0 auto; background: #1e293b; padding: 30px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.3); }
@@ -25,14 +22,22 @@
 
         <div class="steps">
             1. Wait for <strong>GL4U_AllInOne_Studio_installer.zip</strong> to finish downloading.<br>
-            2. Click on the downloaded file at the bottom or top-right of your browser.<br>
+            2. Open the downloaded ZIP file and run the installer inside.<br>
             3. Follow the setup wizard instructions to complete the installation.
         </div>
 
         <p style="font-size: 14px; color: #94a3b8;">
             If the download didn't start automatically,
-            <a href="https://github.com/gridlogics4u-sketch/GL4U_A1C/releases/latest/download/GL4U_AllInOne_Studio_installer.zip">click here to try again</a>.
+            <a id="dl-link" href="https://github.com/gridlogics4u-sketch/GL4U_A1C/releases/download/GL4U_A1C/GL4U_AllInOne_Studio_installer.zip">click here to try again</a>.
         </p>
     </div>
+
+    <script>
+        window.addEventListener("load", function () {
+            setTimeout(function () {
+                document.getElementById("dl-link").click();
+            }, 800);
+        });
+    </script>
 </body>
 </html>
